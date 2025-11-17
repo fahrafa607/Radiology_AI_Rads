@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rads | AI-Driven Radiology Diagnostics</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo-wrap">
+      <img src="/static/assets/logo.svg" alt="Rads" class="logo" />
+      <h1>Rads</h1>
+    </div>
+    <p class="tagline">AI-Driven Radiology Diagnostics</p>
+  </header>
+
+  <main class="container">
+    <section class="upload-section card">
+      <h2>Upload Your Scan</h2>
+      <p>Select the scan type and upload an image to analyze.</p>
+
+      <div class="form-group">
+        <label for="scanType">Scan Type</label>
+        <select id="scanType">
+          <option value="brain">Brain MRI</option>
+          <option value="xray">Chest X-Ray</option>
+          <option value="breast">Breast X-Ray</option>
+        </select>
+      </div>
+
+      <div class="upload-box" id="uploadBox">
+        <input type="file" id="fileInput" accept="image/*" />
+        <span class="upload-text">Click or drag an image here</span>
+      </div>
+
+      <button id="runBtn" class="primary-btn">Analyze Scan</button>
+    </section>
+
+    <section id="result" class="result card hidden">
+      <h2>Results</h2>
+      <div id="prediction"></div>
+      <div id="confidence"></div>
+      <div id="scores" class="score-list"></div>
+      <div id="heatmapWrap" class="heatmap-wrap"></div>
+    </section>
+
+    <section id="error" class="card error hidden"></section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Rads • By: Mina, Rafa, Samprada</p>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
