@@ -57,15 +57,4 @@
 3. Different Models give different results depending on the data set
 4. This project could help radiologist be more efficient
 
-## References
-[1] “AI in diagnostic imaging: Revolutionising accuracy and efficiency,” ScienceDirect, Jan. 2024, doi: 10.1016/j.cmpbup.2024.100146.
-[2] M. Baklola et al., “Artificial intelligence in disease diagnostics: a comprehensive narrative review of current advances, applications, and future challenges in healthcare,”
-Annals of Medicine and Surgery, vol. 87, no. 7, pp. 4237–4245, May 2025, doi: 10.1097/ms9.0000000000003423.
-[3] R. Obuchowicz, M. Strzelecki, and A. Piórkowski, “Clinical Applications of Artificial Intelligence in Medical Imaging and Image Processing—A Review,” Cancers, vol.
-16, no. 10, p. 1870, May 2024, doi: 10.3390/cancers16101870.
-[4] R. Obuchowicz, M. Strzelecki, and A. Piórkowski, “Clinical Applications of Artificial Intelligence in Medical Imaging and Image Processing—A Review,” Cancers, vol.
-16, no. 10, p. 1870, May 2024, doi: 10.3390/cancers16101870.
-[5] M. S. Ahmed et al., “Joint Diagnosis of Pneumonia, COVID-19, and Tuberculosis from Chest X-ray Images: A Deep Learning Approach,” Diagnostics, vol. 13, no. 15, p.
-2562, Aug. 2023, doi: 10.3390/diagnostics13152562.
-
 
