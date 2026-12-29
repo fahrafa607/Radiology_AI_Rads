@@ -32,28 +32,28 @@
 4. Full model was compiled with Adam optimizer and categorical cross-entropy loss.
 
 ## Result
-• Brain Model 96% Accuracy
-• Chest Model 86% Accuracy
-• Streamlit Web Interface Instead of Flask
-• Grad Cam Heat Map For Brain Scans
-• No Heat Map for Chest Xray's
+1. Brain Model 96% Accuracy
+2. Chest Model 86% Accuracy
+3. Streamlit Web Interface Instead of Flask
+4.  Grad Cam Heat Map For Brain Scans
+5.  No Heat Map for Chest Xray's
 
 ## Testing
-• Cross Validation Testing
-• Random Brain and Chest Images on the internet
-• Testing Multiple Data Sets and Balancing Data Sets
-• Comparing Different Models
-• Tested all functions on the web app are working
+1. Cross Validation Testing
+2. Random Brain and Chest Images on the internet
+3. Testing Multiple Data Sets and Balancing Data Sets
+4. Comparing Different Models
+5. Tested all functions on the web app are working
 
 ## Shortcomings
-• No Breast Cancer Model
-• Hard to find Large Data Sets
-• Multi Class Classification
-• Working on 2 different Multi Class Model
+1. No Breast Cancer Model
+2. Hard to find Large Data Sets
+3. Multi Class Classification
+4. Working on 2 different Multi Class Model
 
 ## Conclusion
-• Working on 2 Multi Class Models has challenges
-• This does not take away a radiologist's job
-• Different Models give different results depending
-on the data set
-• This project could help radiologist be more efficient
+1. Working on 2 Multi Class Models has challenges
+2. This does not take away a radiologist's job
+3. Different Models give different results depending on the data set
+4. This project could help radiologist be more efficient
+
