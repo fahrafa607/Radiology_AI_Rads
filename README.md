@@ -1,1 +1,59 @@
 # RADs
+
+## Introduction
+1. Early-warning diagnostic tool built using deep learning models like CNN and VGG16.
+2. A multi-disease, multiclass classification for Brain MRI and Chest X-rays.
+3. VGG16's strong feature of extraction and efficiency, makes it suitable for medical image classification.
+4. VGG16's strong feature of extraction and efficiency, makes it suitable for medical image classification.
+
+## Literature Review
+1. Machine learning models like CNNs and transfer learning improves diagnostic accuracy for MRI, CT, and X-ray.
+2. Deep learning automates brain tumor detection; e.g., GradCAM boosts interpretability and trust.
+3. VGG16 Approach: Pretrained feature extraction with custom layers enables multi-disease brain MRI classification.
+4. AI models detect multiple thoracic diseases(pneumonia, TB) and sometimes acts as early warning tools.
+
+## Contribution
+1. A unified system that handles two different imaging modalities: brain MRI and chest X-ray.
+2. Two deep learning models instead one, each fine-tuned for its own dataset, improving accuracy and efficiency .
+3. An early-warning design that flags potential abnormalities and encourages users to seek timely medical consultation.
+4. A web interface that allows users to upload scans and receive predictions with confidence scores, enabling real-world, end-to-end usage.
+
+## Mathods
+**For Brain Tumor:**
+1. Brain tumor Images were pre-processed with 300x300 size and different data Augmentation
+2. Class imbalance was addressed by computing class weights i = N/(K.ni) so minority classes contributed more to the loss.
+3. An EfficientNetB3 backbone with ImageNet-pretrained weights was used as a feature extractor,
+4. Training is done using two phases and used Adam optimizer and categorical cross entropy loss
+
+**For Chest X-ray:**
+1. Chest X-ray images were resized to 300×300 and applied different data augmentation.
+2. Class indices and per-class image counts were inspected to understand the distribution of samples across the three categories and check for imbalance.
+3. A VGG16 backbone with and frozen weights was used as a fixed feature extractor for inputs.
+4. Full model was compiled with Adam optimizer and categorical cross-entropy loss.
+
+## Result
+• Brain Model 96% Accuracy
+• Chest Model 86% Accuracy
+• Streamlit Web Interface Instead of Flask
+• Grad Cam Heat Map For Brain Scans
+• No Heat Map for Chest Xray's
+
+## Testing
+• Cross Validation Testing
+• Random Brain and Chest Images on the internet
+• Testing Multiple Data Sets and Balancing Data Sets
+• Comparing Different Models
+• Tested all functions on the web app are working
+
+## Shortcomings
+• No Breast Cancer Model
+• Hard to find Large Data Sets
+• Multi Class Classification
+• Working on 2 different Multi Class Model
+
+## Conclusion
+• Working on 2 Multi Class Models has challenges
+• This does not take away a radiologist's job
+• Different Models give different results depending
+on the data set
+• This project could help radiologist be more efficient
